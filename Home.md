@@ -10,3 +10,12 @@ When you mention that the data is seasonal, do you mean that it follows some sor
 
 Since we just learned clustering, perhaps running a clustering model will yield some better insights into what features will be predictive. Of course, it could also lead you astray-- altering the number of clusters will probably alter what features are representative of that cluster.
 
+# Mark's Comments
+
+Hey Jamie, I echo Conway's comment about this seeming like a very challenging problem! My main curiosity about your approach is your decision to bin the response/dependent variable. Unless I am misunderstanding, you effectively converted your regression problem into a classification problem. Is this because you specifically wanted to use KNN? It makes sense that bigger bins gives you higher accuracy, but that doesn't really help solve the problem.
+
+Assuming you want to stick with classification models, have you tried using a logistic regression classifier or trees / random forest? I have had really good luck with logistic regression for my classification problem.
+
+One other question, what kind of performance have other kaggle competitors been able to attain? It might be interesting to look at the leaderboard to see how much room for improvement there is.
+
+Good luck! 
