@@ -19,3 +19,5 @@ Assuming you want to stick with classification models, have you tried using a lo
 One other question, what kind of performance have other kaggle competitors been able to attain? It might be interesting to look at the leaderboard to see how much room for improvement there is.
 
 Good luck! 
+
+P.S. It just occurred to me that, if you hadn't already, you might want to normalize/scale your features if you're using KNN because it treats each variable as though they are all on the same scale.
